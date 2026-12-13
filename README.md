@@ -2,16 +2,16 @@
 
 🎓 **Étudiante en Master professionnel Ingénierie des Systèmes d'Information et Data Science (ISIDS)**
 
-💻 Passionnée par le développement d'applications web, le développement Backend, la Business Intelligence et la Data Science.
+- Passionnée par le développement d'applications web, le développement Backend, la Business Intelligence et la Data Science.
 
-## 👩‍💻 À propos de moi
+##  À propos de moi
 
-- 🎓 Diplômée d'une Licence en Business Intelligence.
-- 📚 Actuellement en première année de Master professionnel ISIDS.
-- 💡 Intéressée par la conception et le développement de solutions numériques.
-- 🚀 Toujours motivée à apprendre de nouvelles technologies et à développer mes compétences.
+-  Diplômée d'une Licence en Business Intelligence.
+-  Actuellement en première année de Master professionnel ISIDS.
+-  Intéressée par la conception et le développement de solutions numériques.
+-  Toujours motivée à apprendre de nouvelles technologies et à développer mes compétences.
 
-## 🛠️ Compétences techniques
+##  Compétences techniques
 
 **Développement et programmation**
 - Python
@@ -35,7 +35,7 @@
 - Visual Studio Code
 - Postman
 
-## 🚀 Mes projets
+##  Mes projets
 
 ### MyAppConges – Application de gestion des congés
 
@@ -45,7 +45,7 @@ Application web développée avec Django permettant de gérer les demandes de co
 
 🔗 [Consulter le projet sur GitHub](https://github.com/Aya-Abdelhedi/MyAppConges)
 
-## 📫 Me retrouver
+##  Me retrouver
 
 - GitHub : [Aya-Abdelhedi](https://github.com/Aya-Abdelhedi)
 
